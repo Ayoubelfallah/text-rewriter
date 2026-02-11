@@ -10,7 +10,7 @@ os.environ["SSL_CERT_FILE"] = certifi.where()
 app = Flask(__name__)
 CORS(app)
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = "OPENROUTER_API_KEY"
 
 @app.route("/rewrite", methods=["POST"])
 def rewrite_text():
@@ -67,4 +67,5 @@ Text:
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
 
